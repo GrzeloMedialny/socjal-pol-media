@@ -27,6 +27,3 @@
   </footer>
 </body>
 </html>
-
-yuu r 6 8 64  67 647 467 467 467 46 7i ertherher6her6h b6h e5r6her6hver6herb e57 je5thvefr6yhreert fdhdryherth eryh eryhe5 6h345h g e56be5bnert6h3w5e 6h356 35b e5 
-fynherh etryhertherthetr6hwe5 e56hwe5 6 hertyhj e57j 5ew6h 45gwrhsrh5ew6hy 56jh r6um rtyuj457 je657j 4567j 46e57j 6e
